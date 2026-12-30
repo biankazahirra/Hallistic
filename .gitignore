@@ -1,1 +1,5 @@
 node_modules/
+/src/uploads/*
+.env
+*.sql
+!/hallistic_db.sql
